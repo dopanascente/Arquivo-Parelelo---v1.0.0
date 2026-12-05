@@ -1,0 +1,5 @@
+/* Tokens do Arquivo Paralelo (paleta do Doc 04). O vermelho é só carimbo/alerta/denúncia. */
+:root{--bg:#F2F0E8;--sup:#fff;--tx:#202321;--tx2:#666B65;--verde:#416B55;--azul:#4C6C91;--amar:#D6B65D;--borda:#D7D5CC;--carimbo:#B5483F;--sombra:4px 4px 0 var(--tx);
+--f-tit:Fraunces,Georgia,serif;--f-txt:"Space Grotesk",system-ui,sans-serif;--f-mono:"IBM Plex Mono",ui-monospace,Consolas,monospace}
+/* Tema escuro: terminal */
+[data-tema=escuro]{--bg:#101411;--sup:#1A211C;--tx:#E4EFE2;--tx2:#9FB2A3;--borda:#33403A;--sombra:4px 4px 0 var(--verde)}

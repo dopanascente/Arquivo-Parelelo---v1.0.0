@@ -1,0 +1,1 @@
+Coloque aqui os .woff2 de Fraunces, Space Grotesk e IBM Plex Mono (licença OFL). Veja o README.

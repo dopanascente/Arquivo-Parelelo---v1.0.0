@@ -1,0 +1,6 @@
+/* Mobile: navegação inferior, alvos ≥44px, conteúdo em coluna */
+@media(max-width:760px){header nav{display:none}main{padding:24px 16px}h2{font-size:27px}.pilha{height:300px}body{padding-bottom:60px}
+.inf{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;bottom:0;left:0;right:0;background:var(--sup);border-top:3px solid var(--tx);font-size:12px;z-index:5}
+.inf a{min-height:56px;display:flex;align-items:center;justify-content:center;text-decoration:none;border-left:2px solid var(--tx)}.inf a:first-child{border:0}
+dl{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.bt:hover,.ficha:hover{transform:none}}

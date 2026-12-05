@@ -1,0 +1,1 @@
+Reservada para ícones SVG próprios (esta versão usa apenas texto e formas CSS).
